@@ -1,0 +1,154 @@
+{
+  "AstralCompass": {
+    "version": "1.0.6",
+    "files": {
+      "Astro/Content/Mods/AstralCompass/ASHUD_WBP.uasset": "14ebc5dac4fc015f1d0d8b454e32aa5f0c5a54022b5df5e8a2233d971f5b6294",
+      "Astro/Content/Mods/AstralCompass/ASHUD_WBP.uexp": "2b47cebe9ce3dd8a5639f06e964b9c60479cc1fc703e176ce403771aa0c85a1f",
+      "Astro/Content/Mods/AstralCompass/AS_BP.uasset": "4331d81c9fee6d8db1b02fc1754dba195480375c7b1c610cbf765fb1f86331de",
+      "Astro/Content/Mods/AstralCompass/AS_BP.uexp": "7f88e45eb80c53df6153de6c612b7c3cd79b1a3a8430048f89bca4a06f78d5bc"
+    }
+  },
+  "BetterLighting75%": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components_Small/WorkLight.uasset": "19774a99721c932273de50d2034b44802ec33b564dedb238912257c854f17aee",
+      "Astro/Content/Components_Small/WorkLight.uexp": "b30f879d4b81d0396e53ae27e4cad11311d493a4b1bea62786f04b4c9e0b656c"
+    }
+  },
+  "BetterVehiclesMod": {
+    "version": "1.0.4",
+    "files": {
+      "Astro/Content/Vehicles/Hoverboard_BP.uasset": "0a66cb5b60460f5f65f3f1813c09eef31085827807452532a17840ab3c188b6b",
+      "Astro/Content/Vehicles/Hoverboard_BP.uexp": "371034f004b99aa3739688ab9b7ddaf2250758bab9582f6ba82a19016a3b42cb",
+      "Astro/Content/Vehicles/RoverT1.uasset": "ba82b251840b3d42c1b40af0e56ecb91767e37fed84b22d4f7483432d5f60403",
+      "Astro/Content/Vehicles/RoverT1.uexp": "3bd6b88b49868e6d158b0087f4b790a5fd51fa90e72fca6bf0c4b1e380cac851",
+      "Astro/Content/Vehicles/RoverT2.uasset": "8f57a42a3c8eb430805f1975f19010de86785f873f42a30a2b777646b938f59f",
+      "Astro/Content/Vehicles/RoverT2.uexp": "483d909e2d1f3b1e505604962ccb4c4ca905af1f281db984d545a440641f0c8e",
+      "Astro/Content/Vehicles/RoverT2B.uasset": "9f5aa7b6e6c9295a53ef9814c66103270cd51adc0d7cb6be34e659ec28a8e587",
+      "Astro/Content/Vehicles/RoverT2B.uexp": "6106ca0ffc8314c2b1dfb5a52826b424e9c23cd0e8c57b324bd6e3aaa702dbb9",
+      "Astro/Content/Vehicles/Rover_Large.uasset": "8e466eed4780c0eb55db87af405de9ef5892975c724b6b9d216bd64c97d39d36",
+      "Astro/Content/Vehicles/Rover_Large.uexp": "e6567d9aea15d8b4b69e05c9046163cac0fb3c79a7cf1bd7b6f687c4e3b30e23",
+      "Astro/Content/Vehicles/Rover_XL.uasset": "1be4a281d42188f3722ab103d35d1812e715f3599ea43b7d32db09e9e45938f3",
+      "Astro/Content/Vehicles/Rover_XL.uexp": "fe937fe0c1743cc4542823d881a5a429c6495dc07c3d0da9852bada0fed15e4d",
+      "Astro/Content/Vehicles/GravitySphere/GravitySphere_BP.uasset": "260d5394e2eda35cd14add78125623362d5c1a47dbadf185d8299ee9fd4e99d7",
+      "Astro/Content/Vehicles/GravitySphere/GravitySphere_BP.uexp": "e4c838e80f27f7425b1ca30c33f60a4dbd810bd661e133569891ced06506ca4c",
+      "Astro/Content/Vehicles/Rails/RailCar_Engine_Personal.uasset": "8104c36979b2bd40646c645b373cf58299df1ad504fb87b944dea455b920b643",
+      "Astro/Content/Vehicles/Rails/RailCar_Engine_Personal.uexp": "d9c93e419b35c6408a61990c9659e8702576ebcfd82f7353b3473ed4214dc8b2",
+      "Astro/Content/Vehicles/Rails/RailNetworkInstance.uasset": "a9bd73d9c61e136e88a6387a52581127135cfe415a4d067c059c5e4f127a9ef2",
+      "Astro/Content/Vehicles/Rails/RailNetworkInstance.uexp": "33c5cf3456e451edeb82dc1bc9af765e5daf26b868ab56bbd988e16ff58e12ce",
+      "Astro/Content/Vehicles/Rails/RailPost_Junction.uasset": "2afe77c187d045f93969f7c7c023d2f372923fa824f977e20a8752787b7c1059",
+      "Astro/Content/Vehicles/Rails/RailPost_Junction.uexp": "c3d52e7dd65f4d51b6f2ffe85ada60ab469951ae498fe1b06688d4dc58f64d9c",
+      "Astro/Content/Vehicles/VTOL/VTOL_BP.uasset": "d578251a3db5078a7802c3d8280d7277d15a8b90a126b0e80c81a188558f4b39",
+      "Astro/Content/Vehicles/VTOL/VTOL_BP.uexp": "04e214fe84254b9235ac6b4c498a170c21336ca2473d5c57f9c5fe5a8b1c301e"
+    }
+  },
+  "HoverboardBoost": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Vehicles/Hoverboard_BP.uasset": "0a66cb5b60460f5f65f3f1813c09eef31085827807452532a17840ab3c188b6b",
+      "Astro/Content/Vehicles/Hoverboard_BP.uexp": "e0d864767e4c1761840b71a697c29e2d6a629989ebc3ee728a7816ea7dd809bf"
+    }
+  },
+  "LongerJetpackFlightTimex5": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components_Small/Jetpacks/ConsumableJumpjet_BP.uasset": "780b976c648b9f4c1dd8e9879cb4829966c75e934183631632657125a40f8e50",
+      "Astro/Content/Components_Small/Jetpacks/ConsumableJumpjet_BP.uexp": "6f52b67abafd91eb5c8a55e70c2da23f4bfc935669ed1dbedfee4a224ab2493f",
+      "Astro/Content/Components_Small/Jetpacks/HydrazineJetpack_BP.uasset": "128a43b9ceda15f2b8ef8ab3adbf2aaa9dbff2ecaa500ac2792f1c2bb08bef38",
+      "Astro/Content/Components_Small/Jetpacks/HydrazineJetpack_BP.uexp": "55099a4ff9f4f19acae7590fdc4e386d2ab3fb8a037301611aa9adcbb1c5d8e5"
+    }
+  },
+  "MegaLevelingBlock": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components_Terrain/LevelingBlock.uasset": "a4a7f2532f8ea9e3c9e11dcabc3a662f3ad098ad2bdd0f3c35e28a1bcedfecd5",
+      "Astro/Content/Components_Terrain/LevelingBlock.uexp": "c3759b44ce2ca4dee8bd36f6f576e3d628aaa55c50e21dfc63dfad2e53eacbe3"
+    }
+  },
+  "MoreResourcex20": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Scenarios/Shared/Decorator_MineralFlecks.uasset": "b19579de4f79d893cc47312dc7107c390890b02e042f924954fab53f3885036f",
+      "Astro/Content/Scenarios/Shared/Decorator_MineralFlecks.uexp": "b0572fb9169aa68e70cff649f4e6288e2a9edb63671e0dab337d35e296770dfe",
+      "Astro/Content/Scenarios/Shared/Decorator_MineralFlecks_UG.uasset": "caf76015092060f30b0894a8c2735b377222519aafbc4cb593386b744a943ca6",
+      "Astro/Content/Scenarios/Shared/Decorator_MineralFlecks_UG.uexp": "0d83bf6423faf23c6639661f9a77b61e6a08b9d9b7c8ac257292216c134d8a6d",
+      "Astro/Content/Scenarios/Shared/Decorator_OrganicCollectible.uasset": "8a0e7479e54a5893fdc8fdd374f07db7aee5c653455c70a254854ca48cc5e3a5",
+      "Astro/Content/Scenarios/Shared/Decorator_OrganicCollectible.uexp": "9c3a9f44deb2ec5912992273cd499da82a66275a1be6fdba9163b2fd177b14ae"
+    }
+  },
+  "MoreSoilx100": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_1.uasset": "af6d4cf8cea42011336a89af4e852d0cf73a27b6168eea463da6c4c6e8cb0402",
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_1.uexp": "da9cdec50613a3a26b6b94d6ea3b4c8ed4fc2989e50c93d43e01022f8e11bcdd",
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_2.uasset": "a599ecaf738c807534b3a74253dd5a60dd36fe1dfe47960bffe9ee9d8f181e68",
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_2.uexp": "c4b0ba6987766bbb4655bd647b6d6f337e342155d1eb9c237281585a5736f752",
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_3.uasset": "3ea537d4b7a9cadef0292ce89b82676fe209e75c85150e53aee5ba1b2eeaf5d9",
+      "Astro/Content/Components_Medium/Drills_HardTerrain/Drill_T2_HardTerrain_3.uexp": "967976920dc73d791ab717a5eb5fa47b164961eb94179b99c2a06e908e268fb2"
+    }
+  },
+  "MoveSpeedPlus": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Character/DesignAstro.uasset": "c0ce372123cc3f7edef7d4304dbb0c1a992a1b7a4f820ae0a3f5ce6ca5c7229c",
+      "Astro/Content/Character/DesignAstro.uexp": "ef045c00d22ccd2878265a34a21521dc9a6cd335710f8e9d3199036d6a9b4d4a"
+    }
+  },
+  "PowerOverhaulx10": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components/Shelter_BASE.uasset": "9b5a13b602e3fe750b8f89c999610c67a6607c6817186183850aead33fd32828",
+      "Astro/Content/Components/Shelter_BASE.uexp": "829b0245769081c981d5b051f76630666b479da1bac0dd1cb34ea15d566707eb",
+      "Astro/Content/Components_Large/Solar_Large_BP.uasset": "9412bfd4075a6f6200c1d3f7c043e51dc7058f881494f4ab184141594e827a95",
+      "Astro/Content/Components_Large/Solar_Large_BP.uexp": "9f9caf117eefe1ed48f44ca9504275498c970a7affffe153a5f32829945327e7",
+      "Astro/Content/Components_Large/Wind_Large_BP.uasset": "c4d8b3d7ed744c3061343e7eeec8947e4c6587a72a02d9811d28235710c447bd",
+      "Astro/Content/Components_Large/Wind_Large_BP.uexp": "81de3a7c1f7fcbc835626ee2f425a4ededbb526995ef4bf8b236217edcdf9a00",
+      "Astro/Content/Components_Medium/Battery_Large_BP.uasset": "691292b96d605a0fd58edeb8da6b09ea53c7b964998b07e4748ee710e377a1fd",
+      "Astro/Content/Components_Medium/Battery_Large_BP.uexp": "8c0d408ceb6e643a3387ca4f3474f7d93843cfb8c1ea3472c5d0cffe6843a64c",
+      "Astro/Content/Components_Medium/Battery_Medium.uasset": "1c64b0ee9763a02f1ec821f446e256d6fe9d018b1d77d734c2e2f4eac1664c4e",
+      "Astro/Content/Components_Medium/Battery_Medium.uexp": "6bf165b1a1a45e95c21ef6c4d9387f40eb46f0317ffa1fb18df509daf9d2b6db",
+      "Astro/Content/Components_Medium/Generator_Medium.uasset": "bb664cbef3880b3dc4783a48206bcdb638a71466ab08ce8e44d93caa6597b15f",
+      "Astro/Content/Components_Medium/Generator_Medium.uexp": "121dce66358701253a1a2c2d06d275ebcfeafe96d8b0fc63a4bd22fcdf8e4f10",
+      "Astro/Content/Components_Medium/RTG_Base.uasset": "45df3ab40f4dce1c804d387e1bc4150a3983fdd74f22aafd5ff9781bf07d8ab9",
+      "Astro/Content/Components_Medium/RTG_Base.uexp": "dad97c231c0582caf4d726bcfd3cd2a8b283dfec2466c3b7897cffbc09a5e54c",
+      "Astro/Content/Components_Medium/Shelter_T2_BP.uasset": "bd808b332d900397c37f217a5aea9d407637fb8ecea83e899d2d3a3cdd7570ff",
+      "Astro/Content/Components_Medium/Shelter_T2_BP.uexp": "6b6564a36b9dcaaf0d2a50b6b7e9d5cc54577462358ca0f55653aaad781c78ec",
+      "Astro/Content/Components_Medium/Solar_Medium.uasset": "e75ccb5fd36315d41b4bc5ccc097950631f53a621811f6604f3bae0ab1eb62a4",
+      "Astro/Content/Components_Medium/Solar_Medium.uexp": "451d0e1421afba2b803b56fc056c4012e369cce4a4312b9a9a560fefb11d5105",
+      "Astro/Content/Components_Medium/Wind_Medium.uasset": "0bc6a48652cc43eb6c8735b7388fbe1746e8bbf701a1c5f0f5832bf6acf8d6f3",
+      "Astro/Content/Components_Medium/Wind_Medium.uexp": "f84adcb38c424ffafa54261a07a94296ac2a8d465509a034e4fcf1e3f8a386e0",
+      "Astro/Content/Components_Small/Battery.uasset": "9ab9b36edb0a3ccacdc895d99730a2f842434b17d991676acdefea1f3c9a6802",
+      "Astro/Content/Components_Small/Battery.uexp": "4886000a7cc18b647149f3aee9b402aadf48584b98fb6c321cde258ec110fc14",
+      "Astro/Content/Components_Small/Generator_Small.uasset": "0a5217224cd5e3788d056b8d42359ef4d0a522c6b3997a38e06c2b7a16badb41",
+      "Astro/Content/Components_Small/Generator_Small.uexp": "dffb4ca744ffe81abd32423eaebe17408b0c765e563aaa57cc829469ed3bf6cc",
+      "Astro/Content/Components_Small/Power_Cell_Bundle.uasset": "ba891cedb69b633df9252a7ecc59257a44b5f43c4e7a50b91f91538dc36dc184",
+      "Astro/Content/Components_Small/Power_Cell_Bundle.uexp": "82c4494d5dc5bdf550a2ec8edb1e6b521b96e0264d5a56cb6afb8e7a3b0a9028",
+      "Astro/Content/Components_Small/RTG_T1_BP.uasset": "3e7c551928d58443a06b4fc50b9e5d375dda1d75e0595509069d63bccfc91f40",
+      "Astro/Content/Components_Small/RTG_T1_BP.uexp": "fe13ab3c07d932fa4b5302028cd6477371153a643a71eec0fea8d988f94e4dcc",
+      "Astro/Content/Components_Small/Small_Wind.uasset": "c2413622a03b37cf3f5496dcc00ff923206ae660d1cbc098fa253462d954acae",
+      "Astro/Content/Components_Small/Small_Wind.uexp": "b1af1a6bb8c787136c4d27bffed45dd69a793e9ac2df79154c59fda3eb678f8c",
+      "Astro/Content/Components_Small/Solar_Array_T4.uasset": "7003c7ea0a8619935c346ad6192ca366516a91483804e213912ec8cc524b5367",
+      "Astro/Content/Components_Small/Solar_Array_T4.uexp": "c19c0fabece1f5b5d8fd1e1fbe8cab329c8eb80febbb3d746db99b5b8306e33f",
+      "Astro/Content/Components_Small/Solar_Small.uasset": "44542b74dcecf67d53d40c576b9f95171330528100bb24f0e36e57ce710a0773",
+      "Astro/Content/Components_Small/Solar_Small.uexp": "b271bd636f1b1eb6ff02ef61c60c862b132822cd6121de7a28d0a942fc4e1955",
+      "Astro/Content/Components_XL/Wind_XL_BP.uasset": "f042d4c6b597eda1c6e9683e92650e67805295f2d75005fc22bf0d6085fe1d9a",
+      "Astro/Content/Components_XL/Wind_XL_BP.uexp": "c01c911efe5449b8e35866216ae9f2c204df834f3d8ff520bffcc7fa85c68965"
+    }
+  },
+  "SoilCentrifugeRecipesx8": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Components_Large/SoilCentrifugeOutputItemList.uasset": "72763957ef31e4322e0f58c3772dfb4607fdae77f1eb77f4af98178744335570",
+      "Astro/Content/Components_Large/SoilCentrifugeOutputItemList.uexp": "56057ced5ea7e31629f93fe53d66ab9bf7347b48f6b321ec8e60e51d58508550",
+      "Astro/Content/Globals/SoilConversionTable.uasset": "9884acb2c9ec4812d30025637bedc8fcac0011193c078174400b56a1ba9c4169",
+      "Astro/Content/Globals/SoilConversionTable.uexp": "b5cc10f5641c80b70472766a3aae85ae9084831088b6e8806854cbb5f752a2aa"
+    }
+  },
+  "TetherBundleCapacityx50InstantFull": {
+    "version": "1.0.0",
+    "files": {
+      "Astro/Content/Items/TetherBundle.uasset": "94dddc152374fbfd2dddcbc632e5a3a9e1f3320c23bb6679623e4748a788bfa2",
+      "Astro/Content/Items/TetherBundle.uexp": "288f0cba25f70f5677d4b46ab1def7d89d597b59affd4cb8aa6e0094fe9fe2e6"
+    }
+  }
+}

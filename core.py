@@ -25,15 +25,19 @@ def value(raw,c):
  else:val=struct.unpack_from('<f',raw,pos+len(tag))[0]
  if not math.isfinite(val) or val<c.low-.001 or val>c.high+.001:raise ValueError(f'{c.caption}: {val} outside [{c.low}, {c.high}]')
  # Stock slider uses an absolute step; preserve meaningful UI defaults exactly.
- return max(c.low,min(c.high,round(val/c.step)*c.step))
-def read_selection(folder=CONFIGDIR, keys=INDEX):
+ from decimal import Decimal
+ normalized=float(Decimal(round(val/c.step))*Decimal(str(c.step)))
+ return max(c.low,min(c.high,normalized))
+def read_selection(folder=CONFIGDIR, keys=INDEX, controls=None):
  out={}
  for key in keys:
-  i,c=INDEX[key]
+  c=controls[key] if controls is not None else INDEX[key][1]
   f=folder/(slot(c)+'.savecfg')
   if not f.exists():f=folder/(slot(c)+'.sav')
   if f.is_file():
-   try:out[key]=value(f.read_bytes(),c)
+   try:
+    if f.stat().st_size>1_000_000:raise ValueError('Oversized config')
+    out[key]=value(f.read_bytes(),c)
    except Exception as e:raise ValueError(f'{f.name}: {e}') from e
  return out
 ASSET={'AstralCompass':{'ASHUD_WBP':{'Size':'compass'}},

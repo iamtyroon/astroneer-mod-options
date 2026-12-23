@@ -1,4 +1,17 @@
-# Verification for 0.1.0-alpha
+# Verification for 0.2.0-alpha
+
+## 0.2 additions (18 synthetic tests passed on cloud and Windows)
+
+- Discovery of bounded integer/float and boolean JSON controls, stable slots, native page preservation and unknown mod skip.
+- Refusal of conditional schemas, duplicates, invalid values, linked/escaped files, asset hash/default/version conflicts and executable adapter fields.
+- Steam external library app manifest detection, wrong-game rejection, wrong dependency and download hash handling, tested verified download with synthetic bytes.
+- Preview without game/state writes; synthetic fresh install, changed settings, malformed saved value refusal, exact original JSON restoration/reset and uninstall preserving all original PAKs and unrelated saves.
+
+The synthetic integration test mocks only native Unreal asset generation and Windows process/tool interfaces.
+
+**Actual isolated Windows fixture:** using real locally installed Classic 1.8.2.0, repak 0.2.3, UAssetGUI 1.1.0 and legitimate local game/mod assets, generated native registry + widgets for 16 pages / 40 controls, including previously unsupported example declaration and PAK manifest pages; preserved the existing native probe page, verified 62 numeric asset field changes plus declared JSON changes, refused corrupt saved settings without altering outputs, restored defaults and uninstalled with identical original PAK and config hashes. Fixed a Windows long-temp-path issue and verified preview independently reports all 16 pages without writing game files. No actual game launch or important save was used. The proprietary fixture is not distributed.
+
+## 0.1 prior Windows offline evidence
 
 ## Passed locally (offline)
 

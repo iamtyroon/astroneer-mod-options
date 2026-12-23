@@ -48,5 +48,13 @@ FIXED={'Backpack16':'Fixed 16-slot geometry and death storage; no user setting.'
 # Directly configurable without disabling the working F10 console key.
 PAGES['ConsoleEnablerMod']=[C('extraConsole','Refresh console after respawn (0 off, 1 on)',0,0,1,1)]
 INDEX={c.key:(i+1,c) for i,c in enumerate(c for rows in PAGES.values() for c in rows)}
-def slot(c): return 'NMO_CFG_V1_%05d'%INDEX[c.key][0] # preserve lengths inside cooked Kismet jumps
+def slot(c):
+    # Exactly 16 characters as required by the cooked Kismet template.
+    if c.key in INDEX:return 'NMO_CFG_V1_%05d'%INDEX[c.key][0]
+    import hashlib
+    return 'NMOX_'+hashlib.sha256(c.key.encode()).hexdigest()[:11]
+def class_id(c):
+    if c.key in INDEX:return 'NmoCfg%03d'%INDEX[c.key][0]
+    return 'NmoExternal'+slot(c)[5:]
+
 CANS={'smallresource':'SmallResourceCanister_BP_C','mediumres':'MediumResourceCanister_BP_C','largeres':'LargeResourceCanister_BP_C','xlres':'ExtraLargeResourceCanister_BP_C','medgas':'MediumGasCanister_BP_C','largegas':'LargeGasCanister_BP_C','medfluid':'ResourceCanister_Reusable_T2_C','largefluid':'ResourceCanister_Reusable_T3_C','smallsoil':'ResourceCanister_Reusable_C','oxygen':'Oxygen_Tank_Small_C','transsmall':'SmallResourceCanister_BP_C','transmedium':'MediumResourceCanister_BP_C','translarge':'LargeResourceCanister_BP_C','transxl':'ExtraLargeResourceCanister_BP_C','transmedgas':'MediumGasCanister_BP_C','translargegas':'LargeGasCanister_BP_C','transmedfluid':'ResourceCanister_Reusable_T2_C','translargefluid':'ResourceCanister_Reusable_T3_C'}

@@ -4,7 +4,7 @@ import json,hashlib,subprocess,copy,uuid,shutil,sys,concurrent.futures
 from catalog import *
 ROOT=Path(__file__).resolve().parent
 def run(*args,quiet=False):
- p=subprocess.run(list(map(str,args)),cwd=ROOT,capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW,timeout=115)
+ p=subprocess.run(list(map(str,args)),cwd=ROOT,capture_output=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0),timeout=115)
  if p.returncode: raise RuntimeError((args,p.stdout[-300:],p.stderr[-400:]))
  return p.stdout
 def J(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
@@ -27,7 +27,7 @@ def norm(g):return '{'+str(g).upper()+'}'
 def attr(e,n):return next(x for x in e['Data'] if x['Name']==n)
 def sval(prop,n,v):
  a=copy.deepcopy(prop);a.update(Name=n,Value=v);return a
-def classname(c):return 'NmoCfg%03d'%INDEX[c.key][0]
+def classname(c):return class_id(c)
 PREFIX='/Game/Mods/NativeModOptions/Widgets/'
 def widget(gui,work,cooked,data,vis,c,rest):
  name=classname(c);path=PREFIX+name; d=copy.deepcopy(data)

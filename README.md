@@ -1,5 +1,7 @@
 # Native Mod Options for Astroneer
 
+[Nexus Mods listing and downloads](https://www.nexusmods.com/astroneer/mods/263)
+
 **Experimental alpha 0.1.0.** Configure supported community mods through Astroneer's existing AstroModLoader Classic pause-menu Mods page, rather than opening mod files. Change a slider in-game, quit normally, wait a few seconds, and get the new value on the next launch.
 
 This is a **local generator**, not another mod manager and not a bundled mod collection. It reads the player's own assets and makes locally generated PAKs and reversible script adapters. No vanilla game files, modified community-mod assets, third-party executables or personal save data are distributed. Original PAK archives are never overwritten.
